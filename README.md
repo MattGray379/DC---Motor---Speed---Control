@@ -1,4 +1,3 @@
-# DC---Motor---Speed---Control
 # DC Motor Speed Control Using Arduino
 
 ## Project Overview
